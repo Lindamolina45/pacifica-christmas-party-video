@@ -1,0 +1,13 @@
+assets/
+work/
+*.raw
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.ts
+*.png
+*.jpg
+*.jpeg
+*.npy
+__pycache__/
